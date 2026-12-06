@@ -1,8 +1,8 @@
-# Corner Cup Cafe POS
+# Small Cafe POS Starter
 
 A Windows point-of-sale starter for small cafes. It includes a counter app, an owner sales dashboard, and an optional Telegram reporting bot.
 
-**Corner Cup Cafe is fictional sample branding.** A fresh install starts with a sample menu and no orders. The screenshots below use illustrative demo data. The app stores its database and business data locally on the computer running it.
+**Corner Cup Cafe is example branding only.** It is used in the default configuration, sample menu, receipt, logo, and screenshots to demonstrate the app; it is not a real or required business name. Replace it with your own business details and logo before using the POS for real sales. A fresh install starts with a sample menu and no orders. The screenshots below use illustrative demo data. The app stores its database and business data locally on the computer running it.
 
 **License:** [MIT](LICENSE) · **Platform:** Windows · **Python:** 3.11+
 
