@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+primaryColor = "#A32A2A"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F1E8"
+textColor = "#231F1A"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+[server]
+# Settings > Business Settings accepts logos up to 1 MB.
+maxUploadSize = 1

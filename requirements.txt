@@ -1,0 +1,15 @@
+# use_container_width (used in 26 places) is deprecated in newer Streamlit.
+# Tested on 1.67; raise this cap only after re-testing the screens.
+streamlit>=1.46,<1.70
+pandas>=2.0
+reportlab>=4.0
+openpyxl>=3.1
+Pillow>=10.0
+pypdfium2>=4.30
+pywin32>=306; sys_platform == "win32"
+
+# Telegram sales bot (telegram_bot.py)
+python-telegram-bot>=21.0
+# APScheduler 4 has a different API; the bot is written for 3.x.
+APScheduler>=3.10,<4
+python-dotenv>=1.0
